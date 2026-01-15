@@ -58,6 +58,10 @@ The method proposed by Akhtar uses Variable Step size algorithm that adjusts the
 
 It was proven that fMRI noise exhibits high degree of periodicity due to the rapidly switched magnetic gradient currents in the coils. Based on the Wold decomposition theorem all stochastic processes can be split into dominant periodic and residual aperiodic components.
 
+![1768440302595](image/README/1768440302595.png)
+
+Schematic diagram of FxLMS FANC with signal decomposition
+
 The error signal is expressed as: e(n) = ep(n) + ew(n)
 
 where ep(n) is the periodic part of the error signal, while ew(n) is remaining part.
@@ -70,7 +74,11 @@ The simulations for ANC algorithms were carried out using the estimated of the a
 
 The broadband signal ranging from 20 Hz to 2000 Hz and tonal signals at 1 kHz were used, with added white Gaussian noise at different SNR levels.
 
-Performance Comparison
+MSE curve for different SNR values
+
+![1768440405328](image/README/1768440405328.png)
+
+#### Performance Comparison
 
 The performance of FxLMS, FxNLMS and FxVSSLMS was evaluated using Mean Square Error (MSE) curves and Noise Attenuation Level (NAL).
 
@@ -81,6 +89,8 @@ NAL(dB) = 10 log ( |x(n)|² / |e(n)|² )
 where |x(n)|² represents the power of the noise signal, and |e(n)|² represents the power of the error signal after converging.
 
 The FxVSSLMS algorithm shows faster convergence compared to FxLMS with small step-size, and better steady-state performance than FxLMS with large step-size.
+
+![1768440372297](image/README/1768440372297.png)
 
 #### Conclusion
 
